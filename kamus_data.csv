@@ -1,0 +1,16 @@
+﻿Variabel,Definisi,Satuan,Periode,Status
+Permintaan,Jumlah tas yang dipesan pembeli,tas,bulan,Asumsi
+Produksi,Permintaan ÷ (1 − tingkat cacat),tas,bulan,Simulasi
+Kapasitas efektif,Menit kerja ÷ menit/tas × hari × efisiensi,tas,bulan,Estimasi
+Utilisasi,Produksi ÷ kapasitas efektif,%,bulan,Simulasi
+Omzet,Permintaan × harga,Rp,bulan,Simulasi
+Kontribusi,Harga − biaya variabel,Rp/tas,-,Estimasi
+Laba/rugi,Permintaan × kontribusi − biaya tetap,Rp,bulan,Simulasi
+BEP,Biaya tetap ÷ kontribusi (dibulatkan ke atas),tas,bulan,Estimasi
+Margin of safety,(Permintaan − BEP) ÷ permintaan,%,bulan,Simulasi
+Safety stock,z × simpangan harian × √lead time,tas,-,Estimasi
+Titik pesan ulang,Pemakaian harian × lead time + safety stock,tas,-,Estimasi
+Fill rate,Unit terpenuhi ÷ unit dipesan,%,bulan,Belum tersedia
+On-time delivery,Pesanan tepat waktu ÷ pesanan dikirim,%,bulan,Belum tersedia
+CTR,Klik ÷ tayangan,%,minggu,Belum tersedia
+Konversi,Pesanan ÷ pengunjung,%,minggu,Belum tersedia
